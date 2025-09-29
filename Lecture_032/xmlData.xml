@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-16"?>
+<PlatformData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Students>
+    <Student>
+      <Id>101</Id>
+      <Name>Ahmad Zaki</Name>
+      <Email>ahmed@example.com</Email>
+      <DateJoined>2024-01-10T00:00:00</DateJoined>
+    </Student>
+    <Student>
+      <Id>102</Id>
+      <Name>Laila Amin</Name>
+      <Email>laila@example.com</Email>
+      <DateJoined>2024-03-05T00:00:00</DateJoined>
+    </Student>
+  </Students>
+  <Courses>
+    <Course>
+      <Id>1</Id>
+      <Title>C# Basics</Title>
+      <Instructor>Dr. Kamal</Instructor>
+      <DurationHrs>20</DurationHrs>
+    </Course>
+    <Course>
+      <Id>2</Id>
+      <Title>Advanced C#</Title>
+      <Instructor>Dr. Nadia</Instructor>
+      <DurationHrs>30</DurationHrs>
+    </Course>
+  </Courses>
+  <Enrollments>
+    <Enrollment>
+      <EnrollmentId>5001</EnrollmentId>
+      <Student>
+        <Id>101</Id>
+        <Name>Ahmad Zaki</Name>
+        <Email>ahmed@example.com</Email>
+        <DateJoined>2024-01-10T00:00:00</DateJoined>
+      </Student>
+      <Course>
+        <Id>1</Id>
+        <Title>C# Basics</Title>
+        <Instructor>Dr. Kamal</Instructor>
+        <DurationHrs>20</DurationHrs>
+      </Course>
+      <Status>Completed</Status>
+      <EnrolledOn>2024-02-01T00:00:00</EnrolledOn>
+    </Enrollment>
+    <Enrollment>
+      <EnrollmentId>5002</EnrollmentId>
+      <Student>
+        <Id>102</Id>
+        <Name>Laila Amin</Name>
+        <Email>laila@example.com</Email>
+        <DateJoined>2024-03-05T00:00:00</DateJoined>
+      </Student>
+      <Course>
+        <Id>2</Id>
+        <Title>Advanced C#</Title>
+        <Instructor>Dr. Nadia</Instructor>
+        <DurationHrs>30</DurationHrs>
+      </Course>
+      <Status>Active</Status>
+      <EnrolledOn>2024-04-10T00:00:00</EnrolledOn>
+    </Enrollment>
+  </Enrollments>
+</PlatformData>

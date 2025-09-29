@@ -1,0 +1,13 @@
+﻿namespace Lecture_018;
+
+public class PayPalPaymentment : IPaymentMethod
+{
+    public string GetPaymentDetails()
+    {
+        return $"This is a paypal payment service";
+    }
+
+    public bool ProcessPayment(decimal amount) => (amount % 2 == 0);
+
+    public bool RefundPayment(decimal amount) => (amount % 2 == 0);
+}

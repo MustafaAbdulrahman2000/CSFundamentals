@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lecture_023", "Lecture_023.csproj", "{35742E5F-D09B-4761-9C70-BC69C5257CF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Core", "Core\Core.csproj", "{B1B05CE5-A294-4667-B8A8-E5391C0E34CE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Storage", "Storage\Storage.csproj", "{F633BCC9-F457-49B0-9C75-207DEB69EAF5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{35742E5F-D09B-4761-9C70-BC69C5257CF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35742E5F-D09B-4761-9C70-BC69C5257CF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35742E5F-D09B-4761-9C70-BC69C5257CF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35742E5F-D09B-4761-9C70-BC69C5257CF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1B05CE5-A294-4667-B8A8-E5391C0E34CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1B05CE5-A294-4667-B8A8-E5391C0E34CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1B05CE5-A294-4667-B8A8-E5391C0E34CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1B05CE5-A294-4667-B8A8-E5391C0E34CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F633BCC9-F457-49B0-9C75-207DEB69EAF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F633BCC9-F457-49B0-9C75-207DEB69EAF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F633BCC9-F457-49B0-9C75-207DEB69EAF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F633BCC9-F457-49B0-9C75-207DEB69EAF5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
